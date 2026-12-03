@@ -1,3 +1,9 @@
 Git is a version control system.
 Git tracks changes in files.
 Git helps developers manage source code.
+
+Git has three main areas.
+Git uses commits to save changes.
+GitHub hosts Git repositories online.
+
+Git is useful for teamwork and collaboration.
