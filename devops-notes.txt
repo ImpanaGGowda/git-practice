@@ -1,0 +1,3 @@
+DevOps is a combination of Development and Operations.
+DevOps improves software delivery.
+DevOps supports automation and collaboration.
